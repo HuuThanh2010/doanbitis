@@ -1,0 +1,113 @@
+/* Đảm bảo phần hỏi đáp nằm giữa và không bị che bởi header */
+.section-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    padding: 40px 28px 32px 28px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Tiêu đề phần hỏi đáp */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: #007bff;
+    letter-spacing: 1px;
+}
+
+/* Form tìm kiếm */
+.qa-form {
+    background: #f1f7ff;
+    border-radius: 8px;
+    padding: 24px 20px;
+    box-shadow: 0 1px 6px rgba(0,123,255,0.07);
+    margin-bottom: 32px;
+}
+
+.qa-form h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #007bff;
+    margin-bottom: 16px;
+}
+
+.qa-form input {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #b3d7ff;
+    font-size: 1rem;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+.qa-form input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.qa-form button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.qa-form button:hover {
+    background: #0056b3;
+}
+
+.icon-text-a {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+
+
+/* Danh sách câu hỏi đáp */
+.qa-list {
+    margin-bottom: 32px;
+}
+
+.qa-item {
+    margin-bottom: 24px;
+    padding: 18px 20px;
+    background: #f7f9fc;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,123,255,0.07);
+    transition: box-shadow 0.2s;
+}
+
+.qa-item:hover {
+    box-shadow: 0 2px 12px rgba(0,123,255,0.13);
+}
+
+.qa-question {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.qa-answer {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}

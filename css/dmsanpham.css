@@ -1,0 +1,152 @@
+/* Container chung */
+.shoe-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+    padding: 0 15px;
+}
+
+/* Sidebar filter */
+.shoe-filter {
+    flex: 0 0 250px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    height: fit-content;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.filter-options button {
+    margin: 5px;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.filter-options button:hover {
+    background: #f2f2f2;
+}
+
+.filter-colors {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.color-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid #ccc;
+}
+
+.color-dot.red {
+    background: red;
+}
+
+.color-dot.black {
+    background: black;
+}
+
+.color-dot.white {
+    background: #fff;
+}
+
+.color-dot.blue {
+    background: blue;
+}
+
+.color-dot.green {
+    background: green;
+}
+
+.price-range {
+    width: 100%;
+}
+
+.price-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Product list */
+.shoe-products {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.shoe-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.shoe-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.shoe-img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.shoe-name {
+    font-size: 15px;
+    color: #333;
+    min-height: 40px;
+    margin-bottom: 8px;
+}
+
+.shoe-price {
+    margin-bottom: 10px;
+}
+
+.price-sale {
+    color: red;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.price-old {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.btn-detail {
+    background: red;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.btn-detail:hover {
+    background: darkred;
+}
